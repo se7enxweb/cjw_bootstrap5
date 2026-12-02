@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/cjw-bootstrap5",
     "description": "CJW Bootstrap 5 - base frontend extension for Exponential 6 / eZ Publish legacy. Ships Bootstrap 5 and Bootstrap Icons fully locally (no CDN) plus a complete 'bootstrap5' site design: pagelayout, navbar/dropdown menu, footer, breadcrumb and Bootstrap templates for the standard content classes.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "Exponential",
         "Exponential Legacy",
@@ -17,12 +17,14 @@
     "homepage": "https://se7enx.com",
     "license": "GPL-2.0-or-later",
     "require": {
-        "php": ">=8.0"
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "suggest": {
         "se7enxweb/exponential": "Exponential 6 / eZ Publish legacy kernel this extension plugs into via design.ini and override.ini"
     },
     "extra": {
+        "exponential-extension-name": "cjw_bootstrap5",
         "ezpublish-legacy-extension-name": "cjw_bootstrap5"
     },
     "authors": [
