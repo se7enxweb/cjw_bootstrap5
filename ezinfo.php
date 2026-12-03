@@ -10,7 +10,8 @@ class cjw_bootstrap5Info
     {
         return array(
             'Name' => "CJW Bootstrap 5",
-            'Version' => "1.0.2",
+            'Version' => "1.0.3",
+            'Official status' => "Supported",
             'Copyright' => "Copyright (C) CJW Network",
             'Contributor' => "CJW Network",
             'License' => "GNU General Public License v2.0 (glue code); bundled Bootstrap / Bootstrap Icons are MIT-licensed"

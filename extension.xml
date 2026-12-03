@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>CJW Bootstrap 5</name>
-        <version>1.0.2</version>
+        <version>1.0.3</version>
+        <status>supported</status>
         <copyright>Copyright (C) CJW Network</copyright>
         <license>MIT (bundled Bootstrap / Bootstrap Icons) + GNU General Public License v2.0 (extension glue code)</license>
     </metadata>

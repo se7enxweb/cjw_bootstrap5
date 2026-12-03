@@ -205,3 +205,5 @@ not touch any templates — instead, in your own `site_<project>` extension:
 `extension/site_exponential/design/exponential/images/` are working examples
 of exactly this pattern (they currently hold custom logo and favicon files
 that override the Bootstrap defaults from this extension).
+
+**Official status:** Officially Supported for Exponential 6.
